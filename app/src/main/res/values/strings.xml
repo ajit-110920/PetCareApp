@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PetCare</string>
+
+    <string-array name="pet_size">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+    </string-array>
+
+</resources>

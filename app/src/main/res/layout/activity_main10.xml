@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity10"
+    tools:ignore="ExtraText">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="59dp"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:background="#FFFFFF"
+        tools:ignore="MissingConstraints">
+
+        <ImageView
+            android:id="@+id/hhh"
+            android:layout_width="73dp"
+            android:layout_height="59dp"
+            android:background="@color/white"
+            android:src="@drawable/hp" />
+
+        <TextView
+            android:id="@+id/ccc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="10dp"
+            android:text="Know more About your pet"
+            android:textColor="#000000"
+            android:textSize="20dp" />
+
+        <ImageView
+            android:id="@+id/fif"
+            android:layout_width="69dp"
+            android:layout_height="43dp"
+            android:layout_gravity="end"
+            android:background="@color/white"
+            android:src="@drawable/pro" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageButton
+                android:background="@color/white"
+                android:src="@drawable/medic"
+                android:layout_width="382dp"
+                android:layout_height="206dp"
+                android:layout_gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <Button
+                android:text="Pet medical"
+                android:id="@+id/b1"
+                android:layout_width="337dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:backgroundTint="@color/white"
+                android:src="@drawable/tooo"
+                android:layout_width="382dp"
+                android:layout_height="206dp"
+                android:layout_gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <Button
+                android:text="Toy suggestions"
+                android:id="@+id/too"
+                android:layout_width="337dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:src="@drawable/fod"
+                android:layout_width="382dp"
+                android:layout_height="206dp"
+                android:layout_gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <Button
+                android:id="@+id/fs"
+                android:text="food suggestion "
+                android:layout_width="337dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+
+            <ImageButton
+                android:src="@drawable/drr"
+                android:layout_width="382dp"
+                android:layout_height="206dp"
+                android:layout_gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <Button
+                android:id="@+id/dr"
+                android:text="diet recomendation"
+                android:layout_gravity="center"
+                android:layout_width="337dp"
+                android:layout_height="wrap_content" />
+
+            <ImageButton
+                android:src="@drawable/ttt"
+                android:layout_width="382dp"
+                android:layout_height="206dp"
+                android:layout_gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <Button
+                android:id="@+id/tt"
+                android:text="training tips"
+                android:layout_gravity="center"
+                android:layout_width="337dp"
+                android:layout_height="wrap_content" />
+
+            <ImageButton
+                android:src="@drawable/grr"
+                android:layout_width="382dp"
+                android:layout_height="206dp"
+                android:layout_gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <Button
+                android:id="@+id/gt"
+                android:text="grooming tips "
+                android:layout_gravity="center"
+                android:layout_width="337dp"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

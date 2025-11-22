@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#00AFFF</color>
+    <color name="cardBackground">#A1FDF2FD</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#808080</color> <!-- Light gray -->
+    <color name="dark_gray">#333333</color> <!-- Darker gray -->
+    <color name="bottomNavBackground">#A1FDF2FD</color> <!-- Light background -->
+    <color name="bottomNavIconColor">#000000</color>
+</resources>

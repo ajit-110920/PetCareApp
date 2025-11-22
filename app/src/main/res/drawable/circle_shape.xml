@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#FFFFFF"/> <!-- Background color of the circle -->
+    <corners android:radius="60dp"/> <!-- The radius defines how circular it is, adjust as needed -->
+    <stroke android:color="#0D1B0D" android:width="4dp"/> <!-- Border color and width -->
+</shape>
